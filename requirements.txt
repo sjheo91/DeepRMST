@@ -1,0 +1,9 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+scikit-survival>=0.22
+lifelines>=0.27
+torch>=2.2
+joblib>=1.3
+tqdm
